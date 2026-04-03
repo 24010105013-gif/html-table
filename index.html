@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Table</title>
+    <style>
+        /* Table Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        table {
+            width: 90%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            text-align: left;
+            padding: 20px;
+            color: #555;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        td {
+            padding: 20px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* Alternate Row Color (Zebra Stripes) */
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Status Buttons Styling */
+        .status-btn {
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            text-align: center;
+            min-width: 80px;
+            display: inline-block;
+        }
+
+        .progress { background-color: #5cb85c; } /* Green */
+        .open { background-color: #f0ad4e; }     /* Yellow/Orange */
+        .on-hold { background-color: #d9534f; }  /* Red */
+
+        /* Invoice Bold Style */
+        .invoice-no {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <thead>
+        <tr>
+            <th>Invoce</th>
+            <th>Customer</th>
+            <th>Ship</th>
+            <th>Price</th>
+            <th>Pruchased Price</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn progress">Progress</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn open">Open</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn on-hold">On hold</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn progress">Progress</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn on-hold">On hold</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn open">Open</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn open">Open</span></td>
+        </tr>
+        <tr>
+            <td class="invoice-no">1001</td>
+            <td>Mark Otto</td>
+            <td>Japan</td>
+            <td>$3000</td>
+            <td>$1200</td>
+            <td><span class="status-btn progress">Progress</span></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
